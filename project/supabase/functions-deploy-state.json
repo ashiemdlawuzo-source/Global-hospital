@@ -1,0 +1,17 @@
+{
+  "projectId": "71924034",
+  "functions": {
+    "ai-doctor-chat": {
+      "hasChanged": false,
+      "hash": "4e790be8612ba27e2b8c4bde0cb592ba1a393ca99a11565825b740adc4938d1e"
+    },
+    "pi-payment-approval": {
+      "hasChanged": false,
+      "hash": "2f966a6189f8946095c4f80e65a51174a77816f3b23c49359f088481f10bbe9a"
+    },
+    "escrow-cron": {
+      "hasChanged": false,
+      "hash": "4f4626cfd0ea78677594f813a3587d25865810a1b9f22216878163c381543558"
+    }
+  }
+}

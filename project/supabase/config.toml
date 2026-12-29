@@ -1,0 +1,8 @@
+[functions.pi-payment-approval]
+verify_jwt = false
+
+[functions.ai-doctor-chat]
+verify_jwt = false
+
+[functions.escrow-cron]
+verify_jwt = false
