@@ -1,5 +1,6 @@
-const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL ?? '';
-const EDGE_FUNCTION_URL = `${SUPABASE_URL}/functions/v1/pi-payment-approval`;
+import { supabaseUrl } from '@/lib/supabase';
+
+const EDGE_FUNCTION_URL = `${supabaseUrl}/functions/v1/pi-payment-approval`;
 
 async function runPaymentAction(
   paymentId: string,
